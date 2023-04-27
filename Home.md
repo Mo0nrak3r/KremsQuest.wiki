@@ -6,6 +6,10 @@
 
 [ARCore Camera](https://developers.google.com/ar/develop/unity-arf/camera-configs)
 
+[ARCore Raycast](https://developers.google.com/ar/develop/unity-arf/hit-test/developer-guide)
+
+[raycast Tutorial](https://www.andreasjakl.com/raycast-anchor-placing-ar-foundation-holograms-part-3/)
+
 ## Git general
 1. Open your command line interface and navigate to the directory you want the project to be in
 
