@@ -4,6 +4,8 @@
 
 [Google Geospatial](https://developers.google.com/ar/develop/unity-arf/geospatial/enable-android)
 
+[ARCore Camera](https://developers.google.com/ar/develop/unity-arf/camera-configs)
+
 ## Git general
 1. Open your command line interface and navigate to the directory you want the project to be in
 
