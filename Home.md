@@ -4,6 +4,43 @@
 
 [Google Geospatial](https://developers.google.com/ar/develop/unity-arf/geospatial/enable-android)
 
+## Git general
+1. Open your command line interface and navigate to the directory you want the project to be in
+
+2. clone the repository to your local device using 
+
+`git clone https://github.com/Mo0nrak3r/KremsQuest.git`
+
+3. Test your clone with
+
+`git status`
+
+This showes you all changes to the repository since your last commit. 
+Since you didnt commit anything yet, it should show 
+
+`On branch master
+Your branch is up to date with 'origin/master'.`
+
+4. Once you made changes, commit them using
+
+`git add .`
+
+Use the "." to add all changes.
+
+With 
+
+`git commit -m "<description>"`
+
+you can stage your changes for the commit and add a description test to it.
+Use 
+
+`git push`
+
+to push them to the GitHub repository.
+
+General idea: It is good practice to use a strategy of “little and often” when committing, with each commit containing a cohesive set of changes that can be easily described in the commit message. 
+
+
 ## GitHub User Token generation
 1. Click your user icon in the top right corner
 2. Settings
