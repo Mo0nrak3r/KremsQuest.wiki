@@ -1,5 +1,5 @@
 # Tutorials
-## Google ARCore
+## Google Developer Guides
 [Google ARCore Setup](https://developers.google.com/ar/develop/unity-arf/getting-started-ar-foundation) 
 
 [Google Geospatial](https://developers.google.com/ar/develop/unity-arf/geospatial/enable-android)
@@ -8,7 +8,9 @@
 
 [ARCore Raycast](https://developers.google.com/ar/develop/unity-arf/hit-test/developer-guide)
 
-[raycast Tutorial](https://www.andreasjakl.com/raycast-anchor-placing-ar-foundation-holograms-part-3/)
+## Other Tutorials
+
+[Raycast Tutorial](https://www.andreasjakl.com/raycast-anchor-placing-ar-foundation-holograms-part-3/)
 
 ## Git general
 1. Open your command line interface and navigate to the directory you want the project to be in
